@@ -22,9 +22,6 @@ agentic-hr-chatbot/
 ├── test_gemini_model.py # Test script for Gemini API
 └── .env # Environment variables (GEMINI_API_KEY, ABSTRACT_API_KEY)
 
-markdown
-Copy code
-
 ---
 
 ## ⚡ Features
@@ -50,24 +47,19 @@ Copy code
 
 - Python 3.10+
 - Install dependencies:
-
-```bash
 pip install -r requirement.txt
 Environment variables in .env:
 
 
 GEMINI_API_KEY=your_gemini_api_key_here
 ABSTRACT_API_KEY=your_abstract_api_key_here
+
 🚀 Running the Chatbot
 1. Console-based chatbot
-bash
-Copy code
 python agentic_hr_chatbot.py
 Type your HR question, or exit to quit.
 
 2. Streamlit Web App
-bash
-Copy code
 streamlit run streamlit_app.py
 Ask HR questions via a chat interface
 
@@ -77,11 +69,9 @@ Fetch relevant policies or holiday info
 Display the answer in the chat
 
 3. Debug Environment (Streamlit)
-bash
-Copy code
+
 streamlit run streamlit_debug.py
 Shows:
-
 Python version
 Current working directory
 Environment variable status
@@ -110,8 +100,6 @@ Holiday API requires AbstractAPI key.
 Gemini API key is required for LLM and embeddings.
 
 🧰 Testing Gemini API
-bash
-Copy code
 python test_gemini_model.py
 🔗 References
 Google GenAI (Gemini) Python SDK
@@ -122,4 +110,3 @@ Sentence Transformers
 
 👨‍💻 Author
 Suraj Kumar Rawani
-Data Science / Machine Learning Intern
