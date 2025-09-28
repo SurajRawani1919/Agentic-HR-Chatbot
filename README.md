@@ -41,7 +41,7 @@ agentic-hr-chatbot/
 4. **Planner-based Tool Selection**  
    - Automatically chooses between `POLICY`, `HOLIDAY`, or `DIRECT` based on the user question.
 
----
+```bash
 
 ## 🛠 Requirements
 
