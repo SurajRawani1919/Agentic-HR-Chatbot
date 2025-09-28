@@ -1,0 +1,8 @@
+streamlit
+langchain
+faiss-cpu
+numpy
+pypdf
+google-generativeai
+requests
+python-dotenv
